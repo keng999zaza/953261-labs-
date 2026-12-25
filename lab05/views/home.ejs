@@ -1,0 +1,14 @@
+<%# Task 2: include the three partials %>
+<%- include('partials/head') %>
+<%- include('partials/header') %>
+
+<%# Task 1c: dynamic shop information %>
+<h1>Welcome to <%= shop.name %></h1>
+
+<p>Find us at <%= shop.branch %>. Open <%= shop.opens %>–<%= shop.closes %>.</p>
+
+<p class="notice"><%= shop.message %></p>
+
+<p><a href="/menu">See the menu →</a></p>
+
+<%- include('partials/footer') %>

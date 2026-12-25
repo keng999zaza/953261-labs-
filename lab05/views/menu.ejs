@@ -1,0 +1,26 @@
+<%- include('partials/head') %>
+<%- include('partials/header') %>
+
+<h1><%= title %></h1>
+
+<ul class="menu-list">
+  <% items.forEach(item => { %>
+    <li class="card">
+      <h2>
+        <a href="/menu/<%= item.id %>"><%= item.name %></a>
+      </h2>
+
+      <p>Category: <%= item.category %></p>
+
+      <p class="price">
+        <% if (item.available === false) { %>
+          Sold out
+        <% } else { %>
+          <%= item.price %> THB
+        <% } %>
+      </p>
+    </li>
+  <% }) %>
+</ul>
+
+<%- include('partials/footer') %>

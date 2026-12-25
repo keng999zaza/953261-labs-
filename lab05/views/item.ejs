@@ -1,0 +1,18 @@
+<%- include('partials/head') %>
+<%- include('partials/header') %>
+
+<h1><%= item.name %></h1>
+
+<p>Category: <%= item.category %></p>
+
+<p class="price">
+  <% if (item.available === false) { %>
+    Sold out
+  <% } else { %>
+    <%= item.price %> THB
+  <% } %>
+</p>
+
+<p><a href="/menu">← Back to the menu</a></p>
+
+<%- include('partials/footer') %>
